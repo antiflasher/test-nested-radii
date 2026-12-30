@@ -1,5 +1,5 @@
 {
-  "name": "test-nested-radius",
+  "name": "test-nested-radii",
   "version": "1.0.0",
   "description": "Checks in a real browser that every rounded container's radius equals the nested radius plus the gap",
   "private": true,

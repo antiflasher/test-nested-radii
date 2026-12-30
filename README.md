@@ -1,4 +1,4 @@
-# test-nested-radius
+# test-nested-radii
 
 Checks in a real browser that nested rounded corners match:
 
@@ -11,7 +11,7 @@ The rule starts from the innermost element. A button with an 8px radius, 12px aw
 ## Install
 
 ```sh
-pnpm add -D github:antiflasher/test-nested-radius#v1.0.0
+pnpm add -D github:antiflasher/test-nested-radii#v1.0.0
 ```
 
 The compiled code is in the repository, so nothing is built on install.
@@ -23,7 +23,7 @@ In `.storybook/vitest.setup.ts`:
 ```ts
 import { setProjectAnnotations } from "@storybook/react-vite";
 import { page } from "@vitest/browser/context";
-import { createNestedRadiusCheck } from "test-nested-radius";
+import { createNestedRadiusCheck } from "test-nested-radii";
 import * as projectAnnotations from "./preview";
 
 const checkNestedRadii = createNestedRadiusCheck({ page, viewports: [375, 1200], maxGapPx: 12 });
